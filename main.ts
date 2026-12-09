@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ENTRY =
-  "Madam Moiselle DIY (inspired),10ml 80%EtOH. Top:4d orange,3d mandarin,3d bergamot,2d orange blossom. Heart:4d Turkish rose,3d jasmine,2d ylang ylang,2d mimosa. Base:3d patchouli,3d white musk,2d vanilla,2d vetiver,2d tonka,2d opoponax. Shake;age 4-6wk dark. Patch-test;avoid eyes.";
+  "Madam Moiselle DIY, 10ml, 80% EtOH. Top: 4d orange, 3d mandarin, 3d bergamot, 2d orange blossom. Heart: 4d Turkish rose, 3d jasmine, 2d ylang ylang, 2d mimosa. Base: 3d patchouli, 3d white musk, 2d vanilla, 2d vetiver, 2d tonka, 2d opoponax. Shake; age 4-6wk dark. Patch-test.";
 
 export function validateEntry(text: string): void {
   if (text.length < 1 || text.length > 280) {
